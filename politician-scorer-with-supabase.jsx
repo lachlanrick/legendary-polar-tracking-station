@@ -3,8 +3,8 @@ import { Search, Filter, ArrowUpDown, ExternalLink, Info, RefreshCw, AlertCircle
 
 // STEP 1: Replace these with your actual Supabase credentials
 // Get these from: Supabase Dashboard > Settings > API
-const SUPABASE_URL = 'zkyepvmdqowsvoxbjseb'  // e.g., 'https://abcdefghijklmnop.supabase.co'
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpreWVwdm1kcW93c3ZveGJqc2ViIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA3ODk4MzgsImV4cCI6MjA4NjM2NTgzOH0.B0qgDjQFc62tVlniRS38zIK3ygZ3foLk-VMnbxDn_RA'     // Your "anon public" key
+const SUPABASE_URL = zkyepvmdqowsvoxbjseb  // e.g., 'https://abcdefghijklmnop.supabase.co'
+const SUPABASE_KEY = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpreWVwdm1kcW93c3ZveGJqc2ViIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA3ODk4MzgsImV4cCI6MjA4NjM2NTgzOH0.B0qgDjQFc62tVlniRS38zIK3ygZ3foLk-VMnbxDn_RA // Your "anon public" key
 
 // Simple Supabase client (no npm package needed for basic queries)
 class SupabaseClient {
